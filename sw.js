@@ -27,7 +27,7 @@ workbox.core.clientsClaim();
  */
 self.__precacheManifest = [
   {
-    "url": "webpack-runtime-b79067a57ec5e561ab0e.js"
+    "url": "webpack-runtime-18a6e0c67077e991481e.js"
   },
   {
     "url": "framework-8092182b2c8a45123cff.js"
@@ -37,7 +37,7 @@ self.__precacheManifest = [
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "198b9908ebbca5cdd2a7fab21d1a07f1"
+    "revision": "33ac39c27aadce809cd07832467031c1"
   },
   {
     "url": "polyfill-14854c9902868fed1421.js"
